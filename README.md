@@ -139,7 +139,6 @@ Dieses Projekt verwendet unter anderem:
 - "FFmpeg" (https://ffmpeg.org/)
 - "AndroidX Media3" (https://developer.android.com/media/media3)
 
-Für NewPipe Extractor gilt GPL-3.0-or-later. Weitere Lizenz- und Copyright-Hinweise sind in "THIRD_PARTY_NOTICES.md" zu beachten.
 
 ---
 
