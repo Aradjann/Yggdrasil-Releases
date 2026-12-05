@@ -1,1 +1,146 @@
 # Yggdrasil-Releases
+
+Yggdrasil Player
+
+Ein eigener Musik- und Radio-Player für Android – mit YouTube-Suche, automatischen Musik-Mixes und Offline-Bibliothek.
+
+Yggdrasil Player ist ein Android-Musikplayer, der direkt auf dem Gerät arbeitet. Er benötigt keinen eigenen Server und keine zusätzliche Discord-Verbindung.
+
+Die Musik wird über YouTube gefunden. Für die Wiedergabe wird NewPipe Extractor verwendet, während yt-dlp weiterhin die Suche, Radio-Mixes und das Speichern von Titeln übernimmt.
+
+Funktionen
+
+Musikplayer
+
+- Wiedergabe von YouTube-Musiktiteln
+- Anzeige von Titel, Künstler und Cover
+- Wiedergabesteuerung mit Pause, Weiter und Zurück
+- Fortschrittsanzeige und Titel-Wiederholung
+- Automatisches Überspringen fehlerhafter Titel
+- Einstellbare Audioqualität
+
+Radio und automatische Musik-Mixes
+
+- Automatische YouTube-Mixes passend zu einem Suchbegriff
+- Ähnliche Titel werden automatisch hinzugefügt
+- Vermeidung doppelter Titel
+- Automatisches Vorladen kommender Titel
+- Einstellbare maximale Titellänge
+- Offline-Radio mit gespeicherten Titeln
+
+Suche
+
+- Suche nach Titeln und Künstlern
+- Direkte Eingabe von YouTube-Links
+- Wiedergabe direkt aus den Suchergebnissen
+- Einzelne Titel können direkt gespeichert werden
+- YouTube-Links können über die Android-Teilen-Funktion an Yggdrasil Player übergeben werden
+
+Offline-Bibliothek
+
+- Musik direkt auf dem Gerät speichern
+- Unterstützung verschiedener Audioformate, abhängig vom verfügbaren Quellstream
+- Speicherung von Coverbildern und Titelinformationen
+- Eigener Speicherordner auswählbar
+- Automatisches Einlesen gespeicherter Musik
+- Zufällige Wiedergabe aus der Bibliothek
+
+Visualizer
+
+- Animierte Audio-Visualisierung
+- Verschiedene Darstellungsstile
+- Einstellbare Empfindlichkeit und Farben
+- Coverdarstellung mit visuellen Effekten
+
+Die Audioaufnahme-Berechtigung wird ausschließlich für den Visualizer benötigt. Es werden keine Mikrofonaufnahmen erstellt.
+
+Android Auto und Android TV
+
+- Integration als Medien-App für Android Auto
+- Zugriff auf Radio und gespeicherte Musik
+- Bedienung über die Fahrzeug-Mediensteuerung
+- Unterstützung von Android TV
+- Bedienung über Fernbedienung und Fokusnavigation
+
+Weitere Funktionen
+
+- Automatische Aktualisierung von yt-dlp
+- Optionaler Import von YouTube-Cookies
+- Diagnoseprotokoll zur Fehlersuche
+- Automatische Prüfung auf App-Updates
+- Einstellungen für Wiedergabe, Qualität und Speicherorte
+
+Technischer Aufbau
+
+Yggdrasil Player basiert auf Kotlin und Android.
+
+Komponente| Aufgabe
+Kotlin| Programmiersprache
+AndroidX Media3| Audiowiedergabe und Mediensitzung
+NewPipe Extractor| Auflösung direkter YouTube-Audiostreams
+yt-dlp| Suche, Radio-Mixes und Downloads
+FFmpeg| Verarbeitung und Konvertierung von Audiodateien
+Kotlin Coroutines| Hintergrundaufgaben
+
+Wiedergabe
+
+Für die normale Wiedergabe werden Audio-Streams mit NewPipe Extractor aufgelöst. Die Wiedergabe erfolgt anschließend über AndroidX Media3.
+
+Falls die Stream-Auflösung fehlschlägt, steht yt-dlp als Rückfalllösung zur Verfügung.
+
+Die aufgelösten Stream-Adressen werden zeitlich begrenzt zwischengespeichert, damit sie bei Bedarf erneut verwendet werden können.
+
+Voraussetzungen
+
+- Android 8.0 (API 26) oder neuer
+- Internetverbindung für Suche und Online-Wiedergabe
+- Ausreichend Speicherplatz für Offline-Musik
+
+Die App unterstützt ARM64- und ARMv7-Geräte.
+
+Installation
+
+1. Die aktuelle APK aus dem GitHub-Releases-Bereich herunterladen.
+2. Die APK auf dem Android-Gerät öffnen.
+3. Falls erforderlich, die Installation aus unbekannten Quellen erlauben.
+4. Yggdrasil Player starten.
+
+Entwicklung und Build
+
+Das Projekt verwendet:
+
+- JDK 17
+- Gradle 8.9
+- Android SDK mit Compile SDK 35
+
+
+Datenschutz
+
+- Die App benötigt keinen eigenen Yggdrasil-Server.
+- Die Wiedergabe und Verarbeitung erfolgen direkt auf dem Android-Gerät.
+- Cookies können optional lokal importiert werden.
+- Die App benötigt eine Internetverbindung für Online-Funktionen.
+- Der Visualizer erstellt keine Mikrofonaufnahmen.
+
+Bei der Nutzung von YouTube werden entsprechende Anfragen an YouTube über die verwendeten Extraktionsbibliotheken gestellt.
+
+Hinweise
+
+Yggdrasil Player ist ein unabhängiges Projekt und steht in keiner offiziellen Verbindung zu YouTube oder Google.
+
+Die Nutzung und das Speichern von Inhalten müssen den geltenden Urheberrechtsbestimmungen sowie den Nutzungsbedingungen der jeweiligen Plattform entsprechen.
+
+Drittanbieter und Lizenzen
+
+Dieses Projekt verwendet unter anderem:
+
+- "NewPipe Extractor" (https://github.com/TeamNewPipe/NewPipeExtractor)
+- "yt-dlp" (https://github.com/yt-dlp/yt-dlp)
+- "FFmpeg" (https://ffmpeg.org/)
+- "AndroidX Media3" (https://developer.android.com/media/media3)
+
+Für NewPipe Extractor gilt GPL-3.0-or-later. Weitere Lizenz- und Copyright-Hinweise sind in "THIRD_PARTY_NOTICES.md" zu beachten.
+
+---
+
+Yggdrasil Player – Deine Musik. Dein Radio. Deine Bibliothek.
