@@ -1,4 +1,4 @@
-# Yggdrasil-Releases
+# Yggdrasil Player
 
 **Yggdrasil Player** – Ein eigener Musik- und Radio-Player für Android mit YouTube-Suche, automatischen Musik-Mixes und Offline-Bibliothek.
 
