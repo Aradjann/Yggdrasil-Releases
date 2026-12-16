@@ -1,4 +1,8 @@
-# Yggdrasil Player
+<p align="center">
+  <img src="banner.jpg" alt="Yggdrasil Player – Your Music. Your Radio. Your World." width="100%">
+</p>
+
+# Yggdrasil-Releases
 
 **Yggdrasil Player** – Ein eigener Musik- und Radio-Player für Android mit YouTube-Suche, automatischen Musik-Mixes und Offline-Bibliothek.
 
@@ -11,7 +15,7 @@ Die Musik wird über YouTube gefunden. Für die Wiedergabe wird NewPipe Extracto
 Die aktuelle APK findest du hier:
 [Yggdrasil Player herunterladen](https://github.com/Aradjann/Yggdrasil-Releases/releases/tag/player-latest)
 
-Die App kann den Download-Link auch selbst teilen: *Optionen → Download-Link teilen*.
+Die App kann den Download-Link auch selbst teilen: *Optionen → Info → App teilen*.
 
 ## Funktionen
 
@@ -91,7 +95,7 @@ Die Audioaufnahme-Berechtigung wird ausschließlich für den Visualizer benötig
 - Prüfung auf App-Updates (auf Wunsch einmal täglich beim Start) und Installation direkt aus der App
 - Rundgang durch die wichtigsten Funktionen
 - Einstellungen für Wiedergabe, Qualität, Speicherorte und Visualizer
-- Info-Bereich mit Version und Entwickler sowie Teilen-Knopf für den Download-Link
+- Info-Bereich mit Version und Entwickler sowie „App teilen“ (Download-Link) und Update-Suche
 
 ## Technischer Aufbau
 
