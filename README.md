@@ -15,7 +15,7 @@ Die Musik wird über YouTube gefunden. Für die Wiedergabe wird NewPipe Extracto
 Die aktuelle APK findest du hier:
 [Yggdrasil Player herunterladen](https://github.com/Aradjann/Yggdrasil-Releases/releases/tag/player-latest)
 
-Die App kann den Download-Link auch selbst teilen: *Optionen → Info → App teilen*.
+Die App kann den Download-Link auch selbst teilen: *Reiter Info → App teilen*.
 
 ## Funktionen
 
@@ -133,7 +133,7 @@ Die App unterstützt ARM64- und ARMv7-Geräte.
 3. Falls erforderlich, die Installation aus unbekannten Quellen erlauben.
 4. Yggdrasil Player starten.
 
-Spätere Updates erkennt die App selbst und bietet sie unter *Optionen → System & Diagnose → Nach App-Update suchen* an.
+Spätere Updates erkennt die App selbst und bietet sie unter *Einstellungen → System & Diagnose → Nach App-Update suchen* an.
 
 ## Entwicklung und Build
 
