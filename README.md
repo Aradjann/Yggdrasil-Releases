@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="banner.jpg" alt="Yggdrasil Player – Your Music. Your Radio. Your World." width="100%">
+  <img src="banner.jpg" alt="Vyron – Music · Radio · More" width="100%">
 </p>
 
-# Yggdrasil-Releases
+# Vyron
 
-**Yggdrasil Player** – Ein eigener Musik- und Radio-Player für Android mit YouTube-Suche, automatischen Musik-Mixes und Offline-Bibliothek.
+**Vyron** – Ein eigener Musik- und Radio-Player für Android mit YouTube-Suche, automatischen Musik-Mixes und Offline-Bibliothek.
 
-Yggdrasil Player ist ein Android-Musikplayer, der direkt auf dem Gerät arbeitet. Er benötigt keinen eigenen Server und keine zusätzliche Discord-Verbindung.
+Vyron ist ein Android-Musikplayer, der direkt auf dem Gerät arbeitet. Er benötigt keinen eigenen Server und keine zusätzliche Discord-Verbindung.
 
 Die Musik wird über YouTube gefunden. Für die Wiedergabe wird NewPipe Extractor verwendet, während yt-dlp die Suche, Radio-Mixes und das Speichern von Titeln übernimmt.
 
 ## Download
 
 Die aktuelle APK findest du hier:
-[Yggdrasil Player herunterladen](https://github.com/Aradjann/Yggdrasil-Releases/releases/tag/player-latest)
+[Vyron herunterladen](https://github.com/Aradjann/Yggdrasil-Releases/releases/tag/player-latest)
 
 Die App kann den Download-Link auch selbst teilen: *Reiter Info → App teilen*.
 
@@ -51,7 +51,7 @@ Die App kann den Download-Link auch selbst teilen: *Reiter Info → App teilen*.
 - Direkte Eingabe von YouTube-Links
 - Wiedergabe direkt aus den Suchergebnissen
 - Einzelne Titel oder ganze Ergebnislisten können direkt gespeichert werden
-- YouTube-Links können über die Android-Teilen-Funktion an Yggdrasil Player übergeben werden
+- YouTube-Links können über die Android-Teilen-Funktion an Vyron übergeben werden
 
 ### Offline-Bibliothek
 
@@ -99,7 +99,7 @@ Die Audioaufnahme-Berechtigung wird ausschließlich für den Visualizer benötig
 
 ## Technischer Aufbau
 
-Yggdrasil Player basiert auf Kotlin und Android.
+Vyron basiert auf Kotlin und Android.
 
 | Komponente | Aufgabe |
 |---|---|
@@ -131,7 +131,7 @@ Die App unterstützt ARM64- und ARMv7-Geräte.
 1. Die aktuelle APK aus dem [GitHub-Releases-Bereich](https://github.com/Aradjann/Yggdrasil-Releases/releases/tag/player-latest) herunterladen.
 2. Die APK auf dem Android-Gerät öffnen.
 3. Falls erforderlich, die Installation aus unbekannten Quellen erlauben.
-4. Yggdrasil Player starten.
+4. Vyron starten.
 
 Spätere Updates erkennt die App selbst und bietet sie unter *Einstellungen → System & Diagnose → Nach App-Update suchen* an.
 
@@ -157,7 +157,7 @@ Bei der Nutzung von YouTube werden entsprechende Anfragen an YouTube über die v
 
 ## Hinweise
 
-Yggdrasil Player ist ein unabhängiges Projekt und steht in keiner offiziellen Verbindung zu YouTube oder Google.
+Vyron ist ein unabhängiges Projekt und steht in keiner offiziellen Verbindung zu YouTube oder Google.
 
 Die Nutzung und das Speichern von Inhalten müssen den geltenden Urheberrechtsbestimmungen sowie den Nutzungsbedingungen der jeweiligen Plattform entsprechen.
 
@@ -172,4 +172,4 @@ Dieses Projekt verwendet unter anderem:
 
 ---
 
-**Yggdrasil Player – Deine Musik. Dein Radio. Deine Bibliothek.**
+**Vyron – Music · Radio · More**
